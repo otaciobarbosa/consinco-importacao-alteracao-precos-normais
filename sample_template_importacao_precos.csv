@@ -1,10 +1,10 @@
-1001;7891234567895;TRANS-001;UN;12,90;EmpresaX;Alimentos;26-11-2025;Ajuste de preço
-1002;7891234567896;TRANS-002;CX;24,50;EmpresaY;Bebidas;27-11-2025;Promoção de lançamento
-1003;7891234567897;TRANS-003;UN;7,99;EmpresaZ;Mercearia;01-12-2025;Correção de cadastro
-1004;7891234567898;TRANS-004;UN;39,90;EmpresaA;Higiene;05-12-2025;Reajuste custo
-1005;7891234567899;TRANS-005;CX;5,50;EmpresaB;Alimentos;25-12-2025;Campanha natal
-1006;7891234567800;TRANS-006;UN;18,75;EmpresaC;Eletrônicos;10-12-2025;Ajuste de margem
-1007;7891234567801;TRANS-007;UN;3,49;EmpresaD;Higiene;30-11-2025;Reajuste custo
-1008;7891234567802;TRANS-008;CX;29,90;EmpresaE;Bebidas;01-01-2026;Alteração sazonal
-1009;7891234567803;TRANS-009;UN;14,00;EmpresaF;Mercearia;15-12-2025;Atualização de preço
-1010;7891234567804;TRANS-010;CAIXA;99,90;EmpresaG;Eletrônicos;15-01-2026;Promoção especial
+1001;7891234567895;TRANS-001;1;12,90;EmpresaX;Alimentos;26-11-2025;Ajuste de preço
+1002;7891234567896;TRANS-002;24;24,50;EmpresaY;Bebidas;27-11-2025;Promoção de lançamento
+1003;7891234567897;TRANS-003;1;7,99;EmpresaZ;Mercearia;01-12-2025;Correção de cadastro
+1004;7891234567898;TRANS-004;1;39,90;EmpresaA;Higiene;05-12-2025;Reajuste custo
+1005;7891234567899;TRANS-005;50;5,50;EmpresaB;Alimentos;25-12-2025;Campanha natal
+1006;7891234567800;TRANS-006;6;18,75;EmpresaC;Eletrônicos;10-12-2025;Ajuste de margem
+1007;7891234567801;TRANS-007;1;3,49;EmpresaD;Higiene;30-11-2025;Reajuste custo
+1008;7891234567802;TRANS-008;12;29,90;EmpresaE;Bebidas;01-01-2026;Alteração sazonal
+1009;7891234567803;TRANS-009;1;14,00;EmpresaF;Mercearia;15-12-2025;Atualização de preço
+1010;7891234567804;TRANS-010;100;99,90;EmpresaG;Eletrônicos;15-01-2026;Promoção especial
