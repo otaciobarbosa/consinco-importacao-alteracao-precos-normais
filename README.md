@@ -19,7 +19,8 @@ Layout do arquivo (ordem das colunas)
 1. Sequencial Produto — identificador interno do produto (opcional quando GTIN ou Código Transição for usado).
 2. GTIN — código de barras do produto (opcional quando Sequencial Produto ou Código Transição for usado).
 3. Código Transição — identificador de transição/migração (opcional quando os outros identificadores forem usados).
-4. Embalagem — unidade de venda/embalagem (ex.: `UN`, `CX`, `CAIXA`).
+4. Embalagem — valor numérico representando a embalagem/unidade (ex.: `1`, `24`, `50`, `100`).
+   - Interpretação comum: número de unidades na embalagem (por ex. `24` = caixa com 24 unidades). Ajuste conforme seu sistema.
 5. Preço — valor com duas casas e vírgula decimal (ex.: `39,90`).
 6. Empresa — nome fictício da empresa (opcional quando selecionado nos parâmetros da aplicação).
 7. Segmento — segmento da empresa/produto (opcional quando selecionado nos parâmetros da aplicação).
@@ -34,11 +35,11 @@ Regras e observações
 - `Preço` deve usar vírgula como separador decimal e ter duas casas decimais. Recomenda-se enviar apenas itens com preço > 0.
 - Arquivos até 6 MB são aceitos; se tiver muitos registros, divida em múltiplos arquivos.
 
-Exemplo de linhas (do `sample_template_importacao_precos.csv`):
+Exemplo de linhas (do `sample_template_importacao_precos.csv`) — `Embalagem` numérica:
 
 ```
-1001;7891234567895;TRANS-001;UN;12,90;EmpresaX;Alimentos;26-11-2025;Ajuste de preço
-1002;7891234567896;TRANS-002;CX;24,50;EmpresaY;Bebidas;27-11-2025;Promoção de lançamento
+1001;7891234567895;TRANS-001;1;12,90;EmpresaX;Alimentos;26-11-2025;Ajuste de preço
+1002;7891234567896;TRANS-002;24;24,50;EmpresaY;Bebidas;27-11-2025;Promoção de lançamento
 ```
 
 Privacidade
